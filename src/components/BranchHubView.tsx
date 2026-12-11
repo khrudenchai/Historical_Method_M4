@@ -69,7 +69,7 @@ export function BranchHubView({
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
             <h2 className="font-display text-xl font-bold text-[#1D1D1F] sm:text-2xl">
-              เลือกสาขาบทเรียนที่ต้องการศึกษา
+              เลือกหัวข้อเรื่องที่ต้องการศึกษา
             </h2>
             <p className="mt-1 text-sm text-[#6E6E73]">
               ศึกษาเนื้อหาทีละขั้นตอน ฝึกทบทวนด้วย Flash Card และทำแบบทดสอบเก็บคะแนน 5 ตัวเลือก

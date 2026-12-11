@@ -164,7 +164,7 @@ export function ScoreSummaryCard({
           className="inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-xl bg-[#0071E3] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0077ED] sm:flex-none"
         >
           <Home className="h-4 w-4" />
-          <span>ย้อนกลับไปยังหน้าสาขาบทเรียนหลัก</span>
+          <span>ย้อนกลับไปเลือกหัวข้อบทเรียน</span>
         </button>
       </div>
     </main>

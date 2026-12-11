@@ -65,7 +65,7 @@ export function LoginView({ initialProfile, onLogin }: LoginViewProps) {
           <div className="mt-8 rounded-2xl bg-[#F5F5F7] p-5">
             <div className="mb-3 flex items-center gap-2 text-xs font-semibold text-[#1D1D1F]">
               <Compass className="h-4 w-4 text-[#0071E3]" />
-              <span>โครงสร้างบทเรียน 4 สาขาหลัก (6 หัวข้อย่อย)</span>
+              <span>โครงสร้างบทเรียน 4 หัวข้อหลัก (6 หัวข้อย่อย)</span>
             </div>
             <div className="grid gap-2.5 text-xs text-[#424245] sm:grid-cols-2">
               <div className="rounded-xl bg-white p-3">
@@ -78,7 +78,7 @@ export function LoginView({ initialProfile, onLogin }: LoginViewProps) {
               </div>
               <div className="rounded-xl bg-white p-3">
                 <div className="font-semibold text-[#1D1D1F]">3. หลักฐานทางประวัติศาสตร์ไทย</div>
-                <div className="mt-0.5 text-[#6E6E73]">3 สาขาย่อย: ลักษณะ · ความสำคัญ · แหล่งเก็บ</div>
+                <div className="mt-0.5 text-[#6E6E73]">3 หัวข้อ: ลักษณะ · ความสำคัญ · แหล่งเก็บ</div>
               </div>
               <div className="rounded-xl bg-white p-3">
                 <div className="font-semibold text-[#1D1D1F]">4. โครงงานสมัยรัชกาลที่ 6</div>
